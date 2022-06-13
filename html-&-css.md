@@ -144,3 +144,50 @@ background-position:right top;
 1. scroll : 背景圖片會隨著外圍頁面滾動而移動。
 2. fixed : 不會移動。
 3. local : 區塊內滾動時，背景圖片會跟著移動。
+
+## 邊框
+
+| border-style值 | 邊框樣式 |
+|---|---|
+| none | 無 |
+| dotted | 點線 |
+| dashed | 虛線 |
+| solid | 實線 |
+| double | 兩個邊框(邊框寬度使用border-width值) |
+| groove | 槽道(效果取於border-color的值) |
+| ridge | 山脊(效果取於border-color的值) |
+| inset | 凹陷(效果取於border-color的值) |
+| outset | 突出(效果取於border-color的值) |
+
+* 寬度 : 可以指定值，如5px，也可以使用thick、medium、thin。
+```
+p
+{
+    border-style:solid;
+    border-width:5px;
+}
+
+w
+{
+    border-style:solid;
+    border-width:medium;
+}
+```
+
+* 顏色 : 屬性border-color可以設置邊框顏色。可使用以下三種方式 : 
+1. 指定顏色名稱，如red。
+2. 指定RGB值，如rgb(255,255,255)。
+3. 指定16進位值，如ff0000。
+```
+n
+{
+    border-style:solid;
+    border-color:red;
+}
+
+h
+{
+    border-style:solid;
+    border-color:#98bf21;
+}
+```
