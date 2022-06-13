@@ -149,3 +149,30 @@ h
     border-color:#98bf21;
 }
 ```
+
+* 邊框可以有1到4個值 : 
+1. 輸入4個值
+```
+輸入 : border-style:dotted solid double dashed
+輸出 : 上邊框dotted，右邊框solid，下邊框double，左邊框dashed。
+```
+2. 輸入3個值
+```
+輸入 : border-style:dotted solid double
+輸出 : 上邊框dotted，左、右邊框solid，下邊框double
+```
+3. 輸入2個值
+```
+輸入 : border-style:dotted solid
+輸出 : 上、下邊框dotted，左、右邊框solid。
+```
+4. 輸入1個值
+```
+輸入 : border-style:dotted
+輸出 : 4個邊框皆為dotted。
+```
+
+* 邊框可以簡寫，可以在border屬性中設置寬度、樣式、顏色。
+```
+border:5px solid red;
+```
