@@ -73,6 +73,63 @@ p    {color: red;}
 </body>
 ```
 
+## text
+
+* 顏色 : 可使用以下三種方式 : 
+1. 指定顏色名稱，如red。
+2. 指定RGB值，如rgb(255,255,255)。
+3. 指定16進位值，如ff0000。
+```
+body {color:red;}
+h1 {color:#ff0000;}
+h2 {color:rgb(0,0,0);}
+```
+
+*對齊 : 使用text-align設置。當text-align設置為justify，每行寬度相同，左右等距。
+```
+h1 {text-align:center;}
+h2 {text-align:right;}
+h3 {text-align:justify;}
+```
+
+*修飾 : 屬性皆為text-decoration。
+| 值 | 表現 |
+|---|---|
+| none | 刪除底線 |
+| overline | 上劃線 |
+| line-through | 劃掉 |
+| underline | 底線 |
+
+*轉換 : 可將所有字母變為大寫或小寫，或每個單字的第一個字母大寫。屬性皆為text-transform。
+| 值 | 表現 |
+|---|---|
+| uppercase | 所有字母變為大寫 |
+| lowercase | 所有字母變為小寫 |
+| capitalize | 每個單字的第一個字母大寫 |
+
+## 字體
+
+* 使用font-family屬性設置文本的字體，可設置多於一個，若系統不支援第一種字體，會自動嘗試下一種。多種字體間使用分號隔開。若字體名稱超過一個字，須加上引號。
+```
+p{font-family:"Times New Roman", Times, serif;}
+```
+* 使用font-style屬性將文字設置為斜體。
+```
+p {font-style:italic;}
+```
+
+* 尺寸 : 使用font-size屬性設置文本大小。分為絕對大小跟相對大小。
+
+## link 
+
+* link分為四種狀態 : 
+1. link : 未點擊過。
+2. visited : 已點擊過。
+3. hover : 鼠標停留在link上。
+4. active : link被點擊的時候。
+
+* link樣式可以使用任何屬性，如color，decoration，background-color，font等。
+
 ## 背景
 
 | 效果 | 屬性 |
