@@ -43,7 +43,7 @@ p    {color: red;}
 ```
 <head>
 <style>
-#para1
+#p1
 {
 	text-align:center;
 	color:red;
@@ -52,7 +52,7 @@ p    {color: red;}
 </head>
 
 <body>
-<p id="para1">Hello World!</p>
+<p id="p1">Hello World!</p>
 <p>這個段落不會被影響</p>
 </body>
 ```
