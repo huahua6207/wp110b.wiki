@@ -42,8 +42,7 @@
 
 # CSS
 
-* CSS語法可分為兩部分，選擇器跟聲明。聲明由屬性跟值組成，多個聲明之間用分號隔開。
-  在下面的語法中，P是選擇器，{}內是聲明，color和text-align是屬性，red和center是值。
+* CSS語法可分為兩部分，選擇器跟聲明。聲明由屬性跟值組成，多個聲明之間用分號隔開。<br>在下面的語法中，P是選擇器，{}內是聲明，color和text-align是屬性，red和center是值。
 ```
 p
 {
@@ -51,3 +50,25 @@ p
     text-align:center;
 }
 ```
+* CSS分為三種引入方式
+1. Inline : 使用style屬性進行設定。
+```
+<h1 style="color:blue;">
+```
+2. Internal : 使用<style></style>標籤進行設定。
+```
+<head>
+<style>
+body {background-color: powderblue;}
+h1   {color: blue;}
+p    {color: red;}
+</style>
+</head>
+```
+3. External : 獨立設定在副檔名為css的檔案，然後在HTML文件使用<link>進行設定。
+```
+<head>
+  <link rel="stylesheet" href="styles.css">
+</head>
+```
+
