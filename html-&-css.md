@@ -95,7 +95,7 @@ p    {color: red;}
 </body>
 </html>
 ```
-* class選擇器用於描述一組樣式,用.class可以選擇需要的樣式。(可以有很多個)
+* class選擇器用於描述一組樣式，用.class可以選擇需要的樣式。(可以有很多個)
 ```
 <!DOCTYPE html>
 <html>
@@ -114,3 +114,33 @@ p    {color: red;}
 </body>
 </html>
 ```
+
+## 背景
+
+| 效果 | 屬性 |
+|---|---|
+| 顏色 | background-color |
+| 圖片(全部覆蓋) | background-image |
+| 圖片(覆蓋範圍設定) | background-repeat |
+| 圖片(改變位置) | background-position |
+| 圖片(屬性) | background-attachment |
+
+背景顏色
+```
+body {background-color:#b0c4de;}
+```
+
+背景圖片
+```
+body
+{
+background-image:url('example.png');
+background-repeat:no-repeat;
+background-position:right top;
+}
+```
+
+* background-attachment可分為三種 : 
+1. scroll : 背景圖片會隨著外圍頁面滾動而移動。
+2. fixed : 不會移動。
+3. local : 區塊內滾動時，背景圖片會跟著移動。
