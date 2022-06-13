@@ -150,9 +150,6 @@ h
 }
 ```
 
-* margin和padding
-![圖片](https://www.runoob.com/wp-content/uploads/2013/08/VlwVi.png)
-
 * 邊框可以有1到4個值 : 
 1. 輸入4個值
 ```
@@ -179,6 +176,25 @@ h
 ```
 border:5px solid red;
 ```
+
+* margin和padding
+
+![圖片](https://github.com/huahua6207/pic/blob/main/VlwVi.png)
+
+mardin與padding可以單獨改變上下左右的距離，也可以同時改變。
+可以有1到4個值，與邊框樣式簡寫方式相同。
+```
+margin-top:100px;
+margin-bottom:100px;
+margin-right:50px;
+margin-left:50px;
+
+padding-top:25px;
+padding-bottom:25px;
+padding-right:50px;
+padding-left:50px;
+```
+
 
 ## 列表
 
