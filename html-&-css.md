@@ -50,6 +50,7 @@ p
     text-align:center;
 }
 ```
+
 * CSS分為三種引入方式
 1. Inline : 使用style屬性進行設定。
 ```
@@ -72,3 +73,44 @@ p    {color: red;}
 </head>
 ```
 
+* CSS的注釋以 / * 開始， * / 結束。
+
+* id選擇器可以精確鎖定想要改變的東西，以#定義。(只能有一個)
+```
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+#para1
+{
+	text-align:center;
+	color:red;
+} 
+</style>
+</head>
+
+<body>
+<p id="para1">Hello World!</p>
+<p>這個段落不會被影響</p>
+</body>
+</html>
+```
+* class選擇器用於描述一組樣式,用.class可以選擇需要的樣式。(可以有很多個)
+```
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.center
+{
+	text-align:center;
+}
+</style>
+</head>
+
+<body>
+<h1 class="center">標題置中</h1>
+<p class="center">段落置中</p> 
+</body>
+</html>
+```
