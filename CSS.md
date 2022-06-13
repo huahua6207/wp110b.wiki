@@ -150,6 +150,9 @@ h
 }
 ```
 
+* margin和padding
+![圖片](https://www.runoob.com/wp-content/uploads/2013/08/VlwVi.png)
+
 * 邊框可以有1到4個值 : 
 1. 輸入4個值
 ```
@@ -175,4 +178,49 @@ h
 * 邊框可以簡寫，可以在border屬性中設置寬度、樣式、顏色。
 ```
 border:5px solid red;
+```
+
+## 列表
+
+* 分為有序及無序。
+1. 有序(ol) : 列表的標記使用數字或字母。
+```
+ol.a {list-style-type: upper-roman;}
+ol.b {list-style-type: lower-alpha;}
+```
+2. 無序(ul) : 列表的標記使用特殊圖形。
+```
+ul.a {list-style-type: circle;}
+ul.b {list-style-type: square;}
+```
+
+## 表格
+
+* 表格邊框使用border屬性。
+```
+單框
+table
+{
+    border-collapse:collapse;
+}
+
+雙框
+table,th,td
+{
+    border: 1px solid black;
+}
+```
+* 使用width和height屬性定義寬度和高度。
+* 使用text-align和vertical-align屬性對齊文字。前者為水平對齊(置左、置中、置右)，後者為垂直對齊(置上、置中、置下)。
+```
+td
+{
+    text-align:right;
+}
+
+td
+{
+    height:50px;
+    vertical-align:bottom;
+}
 ```
