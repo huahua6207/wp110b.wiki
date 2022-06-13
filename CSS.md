@@ -41,8 +41,6 @@ p    {color: red;}
 
 * id選擇器可以精確鎖定想要改變的東西，以#定義。(只能有一個)
 ```
-<!DOCTYPE html>
-<html>
 <head>
 <style>
 #para1
@@ -57,12 +55,9 @@ p    {color: red;}
 <p id="para1">Hello World!</p>
 <p>這個段落不會被影響</p>
 </body>
-</html>
 ```
 * class選擇器用於描述一組樣式，用.class可以選擇需要的樣式。(可以有很多個)
 ```
-<!DOCTYPE html>
-<html>
 <head>
 <style>
 .center
@@ -76,7 +71,6 @@ p    {color: red;}
 <h1 class="center">標題置中</h1>
 <p class="center">段落置中</p> 
 </body>
-</html>
 ```
 
 ## 背景
